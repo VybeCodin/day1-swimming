@@ -51,7 +51,9 @@ export default function Home() {
                     <span aria-hidden="true">~</span>
                   </div>
                 </div>
-                <h3 className="font-display text-2xl text-navy">{service.title}</h3>
+                <h3 className="font-display text-2xl font-extrabold tracking-[-0.03em] text-navy">
+                  {service.title}
+                </h3>
                 <p className="mt-4 text-base leading-7 text-slate-600">
                   {service.description}
                 </p>
@@ -91,7 +93,9 @@ export default function Home() {
                   <p className="text-sm uppercase tracking-[0.28em] text-slate-500">
                     Success rate
                   </p>
-                  <p className="mt-3 font-display text-5xl text-navy">94%</p>
+                  <p className="mt-3 font-display text-5xl font-extrabold tracking-[-0.05em] text-navy">
+                    94%
+                  </p>
                   <p className="mt-3 text-sm leading-6 text-slate-600">
                     Swimmers report stronger confidence after their first month.
                   </p>
@@ -100,7 +104,9 @@ export default function Home() {
                   <p className="text-sm uppercase tracking-[0.28em] text-slate-300">
                     Program style
                   </p>
-                  <p className="mt-3 font-display text-3xl">Fun + Focused</p>
+                  <p className="mt-3 font-display text-3xl font-extrabold tracking-[-0.04em]">
+                    Fun + Focused
+                  </p>
                   <p className="mt-3 text-sm leading-6 text-slate-200">
                     Playful energy backed by professional instruction.
                   </p>

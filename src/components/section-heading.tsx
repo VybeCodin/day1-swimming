@@ -14,7 +14,7 @@ export function SectionHeading({
       <p className="text-sm font-semibold uppercase tracking-[0.28em] text-slateBlue">
         {eyebrow}
       </p>
-      <h2 className="mt-4 font-display text-4xl leading-tight text-navy sm:text-5xl">
+      <h2 className="mt-4 font-display text-4xl font-extrabold leading-tight tracking-[-0.03em] text-navy sm:text-5xl">
         {title}
       </h2>
       <p className="mt-5 text-base leading-8 text-slate-600 sm:text-lg">
